@@ -1,0 +1,121 @@
+:root {
+  --primary-color: #4caf50;
+  --secondary-color: #f5f5f5;
+  --font-family: roboto, sans-serif;
+  --background-color: #ffffff;
+}
+
+#formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  padding: 24px;
+  border-radius: 12px;
+  color: var(--primary-color);
+  background-color: #ffffff;
+  font-family: var(--font-family);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  height: auto;
+  box-sizing: border-box;
+}
+
+.nome-formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.email-formulario {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+button[type="submit"] {
+  align-self: center;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url("https://i.pinimg.com/1200x/ec/33/40/ec334048c56d2cfbbdcd7e04de2a3094.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: var(--font-family);
+}
+main {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button[type="submit"]:hover {
+  background-color: #45a049;
+}
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 16px;
+}
+input::placeholder {
+  color: rgb(77, 76, 76);
+}
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: rgba(232, 223, 223, 0.337);
+}
+#sucesso {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url("https://i.pinimg.com/736x/9c/ef/6e/9cef6e203b10e2ab8a5ef3ac751e4d52.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: var(--font-family);
+}
+#sucesso-1 {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+  border-radius: 12px;
+  color: var(--primary-color);
+  background-color: rgba(255, 255, 255, 0.8);
+  font-family: var(--font-family);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  max-width: calc(100vw - 32px);
+}
+p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
